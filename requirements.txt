@@ -1,0 +1,4 @@
+customtkinter>=5.2
+paramiko>=3.4
+keyring>=25
+pillow>=10
