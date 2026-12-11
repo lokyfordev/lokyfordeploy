@@ -135,4 +135,4 @@ Issues and pull requests are welcome. Please describe your hosting setup (cPanel
 
 ---
 
-<sub>Keywords: deploy Rust to cPanel, Rust shared hosting, Laravel Rust deployment, Axum cPanel, Rust web app hosting, cPanel SSH deploy tool, WSL cross compile Rust Linux, MariaDB Rust, AutoSSL subdomain, one-click deploy Windows, Rust backend hosting cheap, deploy Rust without Docker, deploy Rust without VPS.</sub>
+<sub>Keywords: deploy Rust to cPanel, Rust shared hosting, Laravel Rust deployment, Axum cPanel, Rust web app hosting, cPanel SSH deploy tool, WSL cross compile Rust Linux, MariaDB Rust, AutoSSL subdomain, one-click deploy Windows, Rust backend hosting cheap, deploy Rust without Docker, deploy Rust without VPS. with all love</sub>
